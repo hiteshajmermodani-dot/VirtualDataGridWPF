@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>Sample_Application</RootNamespace>
+    <AssemblyName>Sample Application</AssemblyName>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>FastGrid.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="FastGrid.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="VirtualDataGridWPF" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>
