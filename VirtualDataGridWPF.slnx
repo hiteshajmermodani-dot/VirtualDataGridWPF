@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Sample Application/Sample Application.csproj" />
+  <Project Path="VirtualDataGridWPF/VirtualDataGridWPF.csproj" />
+</Solution>
